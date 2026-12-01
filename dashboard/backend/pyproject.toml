@@ -5,18 +5,18 @@ description = "Read-only local dashboard over local .stage worker directories"
 license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
-    "fastapi>=0.143.0",
-    "httpx>=0.28.1",
-    "pydantic>=2.7",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
     "pywebpush>=2.5.0",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
 ]
 
 [dependency-groups]
 dev = [
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "pytest>=8.2",
-    "ruff>=0.5",
+    "ruff>=0.17.6",
 ]
 
 [build-system]
